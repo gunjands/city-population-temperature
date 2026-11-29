@@ -57,6 +57,8 @@ city_population_temperature/
 ```bash
 git clone https://github.com/gunjands/city-population-temperature.git
 cd city-population-temperatue
+python -m venv venv
+source venv/bin/activate        # On Windows: venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
