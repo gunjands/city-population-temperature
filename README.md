@@ -68,12 +68,13 @@ python3 src/extract_temperatue.py
 
 
 # Roadmap
+```text
 [x] Curate 400-city data with official Census and MoHUA classification
 [x] Extract Open-meteo coords and temperature data in the data pipeline.
 [] Extract supporitng variables and data regarding Urban Heat Island.
 [] State Hypothesis and perfom EDA - run essential tier wise analysis.
 [] Visualise correlations and find Ordinary Least Square Estimates.
-
+```
 
 # Attribution & License
 Historical weather data was retrieved via the [Open-Meteo Historical Weather API](https://open-meteo.com/) and city coordinates retrieved via the [Open-Meteo gecoding API](https://open-meteo.com/) and is shared in accordance with the **CC BY 4.0** data license with attribution to Open-Meteo and its underlying meteorological data providers.
