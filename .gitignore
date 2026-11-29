@@ -1,0 +1,21 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets (API keys, passwords)
+.env
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Raw API responses (can be re-downloaded)
+data/raw/*.json
